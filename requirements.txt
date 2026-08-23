@@ -1,0 +1,6 @@
+gradio>=4.44.0
+supabase>=2.7.0
+pymongo>=4.8.0
+python-dotenv>=1.0.1
+pandas>=2.2.0
+certifi>=2024.7.4
